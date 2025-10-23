@@ -53,4 +53,8 @@ class LocationRepository {
         .map(SavedLocation.fromMap)
         .toList();
   }
+
+  Future<void> deleteLocation(String id) async {
+    await _client.from('locations').delete().eq('id', id);
+  }
 }
