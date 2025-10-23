@@ -13,7 +13,7 @@ Future<void> main() async {
 
   // Load env vars
   try {
-    await dotenv.load(fileName: 'assets/env/.env');
+    await dotenv.load(fileName: '.env');
   } catch (_) {
     // If .env is missing, continue; app will assert later if keys are empty
   }
@@ -60,4 +60,3 @@ class _MapsLoginAppState extends State<MapsLoginApp> {
     );
   }
 }
-
